@@ -16,6 +16,7 @@ if you do prefer to take a course/guided project, I think this one is short and 
 4. Learn how to develop on the cloud, e.g. on AWS
 There are a few good courses around there, but I think the Coursera one is the most comprehensive
 
-비전공자라 근-본이 부족해서 인지 shell scripting이 어렵게 느껴짐, 무지성 sudo만 쓰다가 chomod +x 명령어도 까먹음(실화임)  
+비전공자라 근-본이 부족해서 인지 shell scripting이 어렵게 느껴짐.
+무지성 sudo만 쓰다가 권한 나눠져 있는 계정으로 첨 들어가서 chomod +x 명령어도 까먹음(실화임)  
 
 사내강의도 나쁘지 않긴한데 실습 빌런이라 실습을 안하면 배운 것 같지 않은 그런 느낌이라.. 일단 shell script 책/강의 구매함
